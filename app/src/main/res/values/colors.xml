@@ -1,0 +1,7 @@
+<resources>
+    <item name="black" type="color">#000000</item>
+    <item name="orange" type="color">#FF6D00</item>
+    <item name="dark_gray" type="color">#121212</item>
+    <item name="card_bg" type="color">#1E1E1E</item>
+    <item name="white" type="color">#FFFFFF</item>
+</resources>
